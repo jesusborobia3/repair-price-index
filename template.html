@@ -57,12 +57,18 @@ footer{color:var(--mute);font-size:.85rem;margin-top:2rem}
 </tbody>
 </table>
 
+<h2>What changed</h2>
+<p>The data is downloaded again on the 1st of every month. Price moves and dead source links show up here.</p>
+{{CHANGES}}
+
 <h2>Download</h2>
 <ul>
 <li><a href="data/index.csv">index.csv</a>: repair price, launch price and share, one row per model and part</li>
 <li><a href="data/prices.csv">prices.csv</a>: every official repair price collected, including models without a launch price</li>
 <li><a href="data/launch_prices.csv">launch_prices.csv</a>: launch prices with their press release</li>
 <li><a href="data/coverage.csv">coverage.csv</a>: how each brand publishes (or doesn't)</li>
+<li><a href="data/changes.csv">changes.csv</a>: every price change between monthly captures</li>
+<li><a href="data/links.csv">links.csv</a>: the last check of every source link</li>
 </ul>
 <p>Open data, CC BY 4.0. Code MIT. Missing a brand or a country? Prices can be added by hand in <code>data/manual.csv</code>, with a link to the maker's page.</p>
 

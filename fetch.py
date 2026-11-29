@@ -16,6 +16,7 @@ import time
 import urllib.request
 
 from repair_index import sources as S
+from repair_index.changes import CHANGE_KEYS, carry_over, diff, summarise
 
 UA = "repair-price-index/0.1 (+https://github.com/jesusborobia3/repair-price-index)"
 BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
@@ -78,15 +79,41 @@ def main(argv=None):
         except Exception as e:  # keep the other sources
             print(f"{name}: FAILED {e!r}", file=sys.stderr)
             failed.append(name)
+    old = read_csv(DATA / "prices.csv")
+    skipped = [n for n in FETCHERS if n not in args.only.split(",")]
+    rows = carry_over(old, rows, failed + skipped)  # --only must not drop other brands
     rows.sort(key=lambda r: (r["brand"], r["model"], r["part"]))
     DATA.mkdir(exist_ok=True)
+    changes = diff(old, rows, now) if old else []
+    write_outputs(rows, changes, failed, now)
+    s = summarise(changes)
+    print(f"changes: {s['up']} up, {s['down']} down, {s['added']} added, {s['removed']} removed")
+    return 1 if failed and not rows else 0
+
+
+def read_csv(path):
+    if not path.exists():
+        return []
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def write_outputs(rows, changes, failed, now):
     with open(DATA / "prices.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=S.ROW_KEYS)
         w.writeheader()
         w.writerows(rows)
     (DATA / "prices.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
-    return 1 if failed and not rows else 0
-
+    log = DATA / "changes.csv"
+    new_log = not log.exists()
+    with open(log, "a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=CHANGE_KEYS)
+        if new_log:
+            w.writeheader()
+        w.writerows(changes)
+    status = {"run_at": now, "failed_sources": failed, "rows": len(rows),
+              "changes": summarise(changes)}
+    (DATA / "status.json").write_text(json.dumps(status, indent=1) + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
     sys.exit(main())

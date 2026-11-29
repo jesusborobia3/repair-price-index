@@ -14,10 +14,12 @@ from repair_index.site import render
 ROOT = pathlib.Path(__file__).parent
 DATA = ROOT / "data"
 SITE = ROOT / "site"
-CSVS = ["index.csv", "prices.csv", "launch_prices.csv", "coverage.csv"]
+CSVS = ["index.csv", "prices.csv", "launch_prices.csv", "coverage.csv", "changes.csv", "links.csv"]
 
 
 def read(name):
+    if not (DATA / name).exists():
+        return []
     with open(DATA / name, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
@@ -28,12 +30,14 @@ def main():
     coverage = read("coverage.csv")
     date = max((r["captured_at"] for r in prices), default="")
     html = render((ROOT / "template.html").read_text(encoding="utf-8"),
-                  index, coverage, len(prices), date)
+                  index, coverage, len(prices), date,
+                  read("changes.csv"), read("links.csv"))
     (SITE / "data").mkdir(parents=True, exist_ok=True)
     (SITE / "index.html").write_text(html, encoding="utf-8")
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     for name in CSVS:
-        shutil.copyfile(DATA / name, SITE / "data" / name)
+        if (DATA / name).exists():
+            shutil.copyfile(DATA / name, SITE / "data" / name)
     print(f"site/index.html: {len(index)} rows, {len(coverage)} brands, {len(prices)} prices")
 
 

@@ -67,6 +67,33 @@ def coverage_rows(rows: list[dict]) -> str:
     return "\n".join(out)
 
 
+def changes_block(changes: list[dict], links: list[dict], limit: int = 30) -> str:
+    """HTML for the "what changed" section: latest price moves and broken links."""
+    recent = sorted(changes, key=lambda c: c["date"], reverse=True)[:limit]
+    if recent:
+        items = []
+        for c in recent:
+            name = f"{c['brand']} {c['model']}, {PART_LABEL.get(c['part'], c['part'])} ({c['country']})"  # _link escapes
+            if c["change"] == "changed":
+                what = f"{money(c['old_price'])} → {money(c['new_price'])} ({e(c['delta_pct'])} %)"
+            elif c["change"] == "added":
+                what = f"new: {money(c['new_price'])}"
+            else:
+                what = f"no longer listed (was {money(c['old_price'])})"
+            items.append(f"<li>{e(c['date'])}: {_link(c['source_url'], name)}: {what}</li>")
+        body = "<ul>\n" + "\n".join(items) + "\n</ul>"
+    else:
+        body = "<p>No price has changed since the first capture.</p>"
+    broken = [r for r in links if r.get("broken") == "yes"]
+    if broken:
+        li = "\n".join(f"<li>{e(r['status'])}: {_link(r['url'], r['url'])} <small>{e(r['used_in'])}</small></li>"
+                        for r in broken)
+        body += f"\n<p>{len(broken)} source link(s) failed twice in a row:</p>\n<ul>\n{li}\n</ul>"
+    elif links:
+        body += f"\n<p>All {len(links)} source links answered at the last check ({e(max(r['checked_at'] for r in links))}).</p>"
+    return body
+
+
 def summary(rows: list[dict]) -> dict:
     screens = [r for r in rows if r["part"] == "screen"]
     batteries = [r for r in rows if r["part"] == "battery"]
@@ -81,7 +108,8 @@ def summary(rows: list[dict]) -> dict:
     }
 
 
-def render(template: str, index: list[dict], coverage: list[dict], n_prices: int, date: str) -> str:
+def render(template: str, index: list[dict], coverage: list[dict], n_prices: int, date: str,
+           changes: list[dict] | None = None, links: list[dict] | None = None) -> str:
     s = summary(index)
     worst = s["worst"]
     worst_txt = (
@@ -98,6 +126,7 @@ def render(template: str, index: list[dict], coverage: list[dict], n_prices: int
         "{{WORST}}": worst_txt,
         "{{INDEX_ROWS}}": index_rows(index),
         "{{COVERAGE_ROWS}}": coverage_rows(coverage),
+        "{{CHANGES}}": changes_block(changes or [], links or []),
     }
     for k, v in repl.items():
         template = template.replace(k, v)

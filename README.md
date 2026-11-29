@@ -4,7 +4,7 @@ Official screen and battery repair prices for phones sold in the EU, collected f
 
 The goal is a single table that shows how much an official repair costs as a share of the phone's launch price. The EU Right to Repair Directive (2024/1799) asks for a "reasonable" price but sets no figure, and France's ADEME found people stop repairing once the cost goes above 20-30 % of the price of the device.
 
-**Status:** pieces 1-3 of 5 (repair prices, launch prices, brand coverage and a static website in `site/`).
+**Status:** pieces 1-4 of 5 (repair prices, launch prices, brand coverage, a static website in `site/` and a monthly update).
 
 ## Sources (captured 2026-11-29)
 
@@ -66,3 +66,18 @@ Columns: `brand, model, part (screen | screen_outer | battery), price, currency,
 ## License
 
 Code: MIT. Data: CC BY 4.0. Cite the maker's page listed in `source_url`.
+
+## Monthly update
+
+`.github/workflows/monthly.yml` runs on the 1st of every month (and by hand from the Actions tab):
+
+1. `fetch.py` downloads the prices again. If a source fails, its previous prices stay in `prices.csv` with their old `captured_at` date, and the source is listed in `data/status.json`. Every price that went up, went down, appeared or disappeared since the last run is appended to `data/changes.csv`.
+2. `check_links.py` checks each source link once (HEAD, then GET). A link counts as broken after two failed runs in a row. Results go to `data/links.csv`.
+3. `build_index.py` and `build_site.py` rebuild the table and the "What changed" section, and the site is published on GitHub Pages.
+4. If a source failed or a link broke, the workflow opens one issue (it doesn't open a new one while that issue is still open).
+
+To run the same thing locally:
+
+```
+python3 fetch.py && python3 check_links.py && python3 build_index.py && python3 build_site.py
+```

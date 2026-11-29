@@ -1,0 +1,29 @@
+url,used_in,status,fails,broken,checked_at
+https://fairphone.com/wp-content/uploads/2024/09/Introducing-the-most-affordable-Fairphone-5-yet-the-6GB-version.pdf,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/la-nueva-gama-de-samsung-galaxy-s24-ya-esta-disponible-en-precompra-en-espana,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/personaliza-tu-experiencia-de-la-serie-galaxy-s25-con-colores-exclusivos-y-ofertas-especiales-en-samsung-com,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-anuncia-la-llegada-a-espana-de-sus-nuevos-dispositivos-galaxy-con-colores-exclusivos-y-nuevas-ventajas-de-precompra,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-desvela-los-precios-y-colores-exclusivos-de-los-nuevos-galaxy-z-fold7-y-galaxy-z-flip7-en-espana,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-galaxy-a56-5g-galaxy-a36-5g-y-galaxy-a26-5g-ya-estan-disponibles-en-todo-el-mundo,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-galaxy-a57-5g-y-galaxy-a37-5g-ya-disponibles-en-espana,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-inicia-la-precompra-de-la-galaxy-s26-series-con-hasta-975e-de-ahorro-hasta-100-e-de-descuento-adicional-al-pagar-con-bizum-y-colores-exclusivos-disponibles-solo-en-su-web-y-app,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-lanza-en-europa-galaxy-s25-edge-un-dispositivo-ligero-y-delgado-que-establece-un-nuevo-estandar-para-los-smartphones-de-gama-alta,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-ofrece-colores-y-ventajas-exclusivas-para-galaxy-z-flip6-y-galaxy-z-fold6-en-samsung-com,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-presenta-el-galaxy-s25-fe-la-puerta-de-entrada-a-galaxy-ai-y-a-las-funciones-esenciales-de-los-modelos-insignia,launch_prices.csv,200,0,no,2026-11-29
+https://news.samsung.com/es/samsung-renueva-su-gama-galaxy-a-con-dos-dispositivos-versatiles-a-precios-competitivos-galaxy-a25-5g-y-galaxy-a05s,launch_prices.csv,200,0,no,2026-11-29
+https://shop.fairphone.com/spare-parts,coverage.csv prices.csv,200,0,no,2026-11-29
+https://store.google.com/es/repair-cost-estimator,coverage.csv,200,0,no,2026-11-29
+https://support.apple.com/es-es/iphone/repair,coverage.csv prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2024/09/apple-introduces-iphone-16-iphone-16-plus/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2025/09/apple-introduces-iphone-17/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max-the-most-powerful-and-advanced-pro-models-ever/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2026/03/apple-introduces-iphone-17e/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/,launch_prices.csv,200,0,no,2026-11-29
+https://www.apple.com/es/newsroom/2026/09/apple-unveils-iphone-duo/,launch_prices.csv,200,0,no,2026-11-29
+https://www.mi.com/es/support/spare-parts-price/,coverage.csv,200,0,no,2026-11-29
+https://www.motorola.com/es/es/,coverage.csv,404,1,no,2026-11-29
+https://www.oneplus.com/es/support/repair-pricing/details,coverage.csv prices.csv,200,0,no,2026-11-29
+https://www.samsung.com/ie/support/mobile-devices/how-much-will-it-cost-to-repair-my-phone-screen/,coverage.csv prices.csv,200,0,no,2026-11-29
