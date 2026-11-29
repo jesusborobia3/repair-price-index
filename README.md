@@ -63,6 +63,10 @@ Columns: `brand, model, part (screen | screen_outer | battery), price, currency,
 - Every row keeps its source URL and capture date. Prices change, and the date tells you how old a number is.
 - No images or text are copied, only the prices.
 
+## Related
+
+- [phone-repair-watch](https://github.com/jesusborobia3/phone-repair-watch): which phone brands give working repair links in EPREL.
+
 ## License
 
 Code: MIT. Data: CC BY 4.0. Cite the maker's page listed in `source_url`.
