@@ -4,7 +4,7 @@ Official screen and battery repair prices for phones sold in the EU, collected f
 
 The goal is a single table that shows how much an official repair costs as a share of the phone's launch price. The EU Right to Repair Directive (2024/1799) asks for a "reasonable" price but sets no figure, and France's ADEME found people stop repairing once the cost goes above 20-30 % of the price of the device.
 
-**Status:** piece 1 of 5 (data collection). There is no website yet.
+**Status:** pieces 1 and 2a of 5 (repair prices and launch prices). There is no website yet.
 
 ## Sources (captured 2026-11-29)
 
@@ -19,11 +19,24 @@ The goal is a single table that shows how much an official repair costs as a sha
 
 Google, Xiaomi and Motorola don't publish a machine-readable price list yet. They're on the list for piece 2, where prices get captured by hand with their URL and date.
 
+## Repair cost as a share of the launch price
+
+`data/launch_prices.csv` holds the launch price of 39 phones from 2023-2026, each taken from the maker's own press release (Spanish newsroom for Apple and Samsung, the Fairphone press kit for the Fairphone 5). It's the cheapest configuration, at launch. `build_index.py` joins it with the repair prices and writes `data/index.csv`.
+
+First results (2026-11-29, 62 model/part pairs):
+
+- Batteries are cheap everywhere: 6-15 % of the launch price.
+- Screens are not. 22 of 39 screens cost more than 30 % of the phone. The worst are the budget Samsungs (Galaxy A25 5G at 51 %, A26 5G at 50 %) and the iPhone Duo inner screen (49 %).
+- Samsung's flagship S series stays under 20 %. Every iPhone from the 16 on except the 18 Pro is above 30 %.
+
+Caveat: Samsung's repair prices are Irish (the Spanish checker returns 404) and its launch prices are Spanish. Both are in euros, but the countries differ.
+
 ## Use
 
 ```bash
 python3 fetch.py                # all sources -> data/prices.csv and data/prices.json
 python3 fetch.py --only apple   # just one
+python3 build_index.py          # data/index.csv (no network)
 python3 -m pytest -q            # parsers are tested against saved fixtures
 ```
 

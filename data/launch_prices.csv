@@ -1,0 +1,40 @@
+brand,model,launch_price,currency,country,storage,launched,source_url,checked_at
+Apple,iPhone 16,959,EUR,ES,128GB,2024-09,https://www.apple.com/es/newsroom/2024/09/apple-introduces-iphone-16-iphone-16-plus/,2026-11-29
+Apple,iPhone 16 Plus,1109,EUR,ES,128GB,2024-09,https://www.apple.com/es/newsroom/2024/09/apple-introduces-iphone-16-iphone-16-plus/,2026-11-29
+Apple,iPhone 16 Pro,1219,EUR,ES,128GB,2024-09,https://www.apple.com/es/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max/,2026-11-29
+Apple,iPhone 16 Pro Max,1469,EUR,ES,256GB,2024-09,https://www.apple.com/es/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max/,2026-11-29
+Apple,iPhone 16e,709,EUR,ES,128GB,2025-02,https://www.apple.com/es/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/,2026-11-29
+Apple,iPhone 17,959,EUR,ES,256GB,2025-09,https://www.apple.com/es/newsroom/2025/09/apple-introduces-iphone-17/,2026-11-29
+Apple,iPhone 17 Pro,1319,EUR,ES,256GB,2025-09,https://www.apple.com/es/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max-the-most-powerful-and-advanced-pro-models-ever/,2026-11-29
+Apple,iPhone 17 Pro Max,1469,EUR,ES,256GB,2025-09,https://www.apple.com/es/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max-the-most-powerful-and-advanced-pro-models-ever/,2026-11-29
+Apple,iPhone Air,1219,EUR,ES,256GB,2025-09,https://www.apple.com/es/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/,2026-11-29
+Apple,iPhone 17e,709,EUR,ES,256GB,2026-03,https://www.apple.com/es/newsroom/2026/03/apple-introduces-iphone-17e/,2026-11-29
+Apple,iPhone 18 Pro,1469,EUR,ES,,2026-09,https://www.apple.com/es/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/,2026-11-29
+Apple,iPhone 18 Pro Max,1619,EUR,ES,,2026-09,https://www.apple.com/es/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/,2026-11-29
+Apple,iPhone Duo,2339,EUR,ES,256GB,2026-09,https://www.apple.com/es/newsroom/2026/09/apple-unveils-iphone-duo/,2026-11-29
+Samsung,Galaxy S24,909,EUR,ES,128GB,2024-01,https://news.samsung.com/es/la-nueva-gama-de-samsung-galaxy-s24-ya-esta-disponible-en-precompra-en-espana,2026-11-29
+Samsung,Galaxy S24+,1159,EUR,ES,256GB,2024-01,https://news.samsung.com/es/la-nueva-gama-de-samsung-galaxy-s24-ya-esta-disponible-en-precompra-en-espana,2026-11-29
+Samsung,Galaxy S24 Ultra,1479,EUR,ES,256GB,2024-01,https://news.samsung.com/es/la-nueva-gama-de-samsung-galaxy-s24-ya-esta-disponible-en-precompra-en-espana,2026-11-29
+Samsung,Galaxy S25,909,EUR,ES,128GB,2025-01,https://news.samsung.com/es/personaliza-tu-experiencia-de-la-serie-galaxy-s25-con-colores-exclusivos-y-ofertas-especiales-en-samsung-com,2026-11-29
+Samsung,Galaxy S25+,1159,EUR,ES,256GB,2025-01,https://news.samsung.com/es/personaliza-tu-experiencia-de-la-serie-galaxy-s25-con-colores-exclusivos-y-ofertas-especiales-en-samsung-com,2026-11-29
+Samsung,Galaxy S25 Ultra,1459,EUR,ES,256GB,2025-01,https://news.samsung.com/es/personaliza-tu-experiencia-de-la-serie-galaxy-s25-con-colores-exclusivos-y-ofertas-especiales-en-samsung-com,2026-11-29
+Samsung,Galaxy S25 Edge,1259,EUR,ES,256GB,2025-05,https://news.samsung.com/es/samsung-lanza-en-europa-galaxy-s25-edge-un-dispositivo-ligero-y-delgado-que-establece-un-nuevo-estandar-para-los-smartphones-de-gama-alta,2026-11-29
+Samsung,Galaxy S25 FE,759,EUR,ES,128GB,2025-09,https://news.samsung.com/es/samsung-presenta-el-galaxy-s25-fe-la-puerta-de-entrada-a-galaxy-ai-y-a-las-funciones-esenciales-de-los-modelos-insignia,2026-11-29
+Samsung,Galaxy S26,999,EUR,ES,256GB,2026-02,https://news.samsung.com/es/samsung-inicia-la-precompra-de-la-galaxy-s26-series-con-hasta-975e-de-ahorro-hasta-100-e-de-descuento-adicional-al-pagar-con-bizum-y-colores-exclusivos-disponibles-solo-en-su-web-y-app,2026-11-29
+Samsung,Galaxy S26+,1249,EUR,ES,256GB,2026-02,https://news.samsung.com/es/samsung-inicia-la-precompra-de-la-galaxy-s26-series-con-hasta-975e-de-ahorro-hasta-100-e-de-descuento-adicional-al-pagar-con-bizum-y-colores-exclusivos-disponibles-solo-en-su-web-y-app,2026-11-29
+Samsung,Galaxy S26 Ultra,1449,EUR,ES,256GB,2026-02,https://news.samsung.com/es/samsung-inicia-la-precompra-de-la-galaxy-s26-series-con-hasta-975e-de-ahorro-hasta-100-e-de-descuento-adicional-al-pagar-con-bizum-y-colores-exclusivos-disponibles-solo-en-su-web-y-app,2026-11-29
+Samsung,Galaxy Z Flip6,1209,EUR,ES,256GB,2024-07,https://news.samsung.com/es/samsung-ofrece-colores-y-ventajas-exclusivas-para-galaxy-z-flip6-y-galaxy-z-fold6-en-samsung-com,2026-11-29
+Samsung,Galaxy Z Fold6,2009,EUR,ES,256GB,2024-07,https://news.samsung.com/es/samsung-ofrece-colores-y-ventajas-exclusivas-para-galaxy-z-flip6-y-galaxy-z-fold6-en-samsung-com,2026-11-29
+Samsung,Galaxy Z Flip7,1209,EUR,ES,256GB,2025-07,https://news.samsung.com/es/samsung-desvela-los-precios-y-colores-exclusivos-de-los-nuevos-galaxy-z-fold7-y-galaxy-z-flip7-en-espana,2026-11-29
+Samsung,Galaxy Z Flip7 FE,999,EUR,ES,128GB,2025-07,https://news.samsung.com/es/samsung-desvela-los-precios-y-colores-exclusivos-de-los-nuevos-galaxy-z-fold7-y-galaxy-z-flip7-en-espana,2026-11-29
+Samsung,Galaxy Z Fold7,2109,EUR,ES,256GB,2025-07,https://news.samsung.com/es/samsung-desvela-los-precios-y-colores-exclusivos-de-los-nuevos-galaxy-z-fold7-y-galaxy-z-flip7-en-espana,2026-11-29
+Samsung,Galaxy Z Flip8,1299,EUR,ES,256GB,2026-07,https://news.samsung.com/es/samsung-anuncia-la-llegada-a-espana-de-sus-nuevos-dispositivos-galaxy-con-colores-exclusivos-y-nuevas-ventajas-de-precompra,2026-11-29
+Samsung,Galaxy Z Fold8,1999,EUR,ES,256GB,2026-07,https://news.samsung.com/es/samsung-anuncia-la-llegada-a-espana-de-sus-nuevos-dispositivos-galaxy-con-colores-exclusivos-y-nuevas-ventajas-de-precompra,2026-11-29
+Samsung,Galaxy Z Fold8 Ultra,2199,EUR,ES,256GB,2026-07,https://news.samsung.com/es/samsung-anuncia-la-llegada-a-espana-de-sus-nuevos-dispositivos-galaxy-con-colores-exclusivos-y-nuevas-ventajas-de-precompra,2026-11-29
+Samsung,Galaxy A25 5G,299,EUR,ES,128GB,2023-12,https://news.samsung.com/es/samsung-renueva-su-gama-galaxy-a-con-dos-dispositivos-versatiles-a-precios-competitivos-galaxy-a25-5g-y-galaxy-a05s,2026-11-29
+Samsung,Galaxy A26 5G,299,EUR,ES,128GB,2025-03,https://news.samsung.com/es/samsung-galaxy-a56-5g-galaxy-a36-5g-y-galaxy-a26-5g-ya-estan-disponibles-en-todo-el-mundo,2026-11-29
+Samsung,Galaxy A36 5G,379,EUR,ES,128GB,2025-03,https://news.samsung.com/es/samsung-galaxy-a56-5g-galaxy-a36-5g-y-galaxy-a26-5g-ya-estan-disponibles-en-todo-el-mundo,2026-11-29
+Samsung,Galaxy A56 5G,479,EUR,ES,128GB,2025-03,https://news.samsung.com/es/samsung-galaxy-a56-5g-galaxy-a36-5g-y-galaxy-a26-5g-ya-estan-disponibles-en-todo-el-mundo,2026-11-29
+Samsung,Galaxy A37 5G,429,EUR,ES,,2026-04,https://news.samsung.com/es/samsung-galaxy-a57-5g-y-galaxy-a37-5g-ya-disponibles-en-espana,2026-11-29
+Samsung,Galaxy A57 5G,529,EUR,ES,,2026-04,https://news.samsung.com/es/samsung-galaxy-a57-5g-y-galaxy-a37-5g-ya-disponibles-en-espana,2026-11-29
+Fairphone,Fairphone 5,699,EUR,EU,256GB,2023-08,https://fairphone.com/wp-content/uploads/2024/09/Introducing-the-most-affordable-Fairphone-5-yet-the-6GB-version.pdf,2026-11-29
