@@ -1,0 +1,160 @@
+{
+ "products": [
+  {
+   "product_tag_id": "TAG_1789624518328",
+   "product_eng_title": "iPhone Duo",
+   "product_loc_title": "iPhone Duo",
+   "children_present": true,
+   "sort_order": "30",
+   "isDefault": true,
+   "showEstimateDisclaimer": false,
+   "childrenProducts": [
+    {
+     "product_tag_id": "TAG_1789624549749",
+     "product_eng_title": "iPhone Duo",
+     "product_loc_title": "iPhone Duo",
+     "children_present": false,
+     "sort_order": "2",
+     "isDefault": true,
+     "imageUrl": "https://cdsassets.apple.com/content/services/pub/image?productid=301318&size=240x240",
+     "showEstimateDisclaimer": false,
+     "services": [
+      {
+       "serviceLabel": "Daños en la capa de la cubierta",
+       "price": "€55",
+       "sortOrder": "70"
+      },
+      {
+       "serviceLabel": "Daños en el vidrio trasero",
+       "price": "€219",
+       "sortOrder": "61"
+      },
+      {
+       "serviceLabel": "Reparación de la batería",
+       "price": "€269",
+       "sortOrder": "50"
+      },
+      {
+       "serviceLabel": "Daños en la cámara trasera",
+       "price": "€269",
+       "sortOrder": "12"
+      },
+      {
+       "serviceLabel": "Daños en la pantalla exterior",
+       "price": "€489",
+       "sortOrder": "11"
+      },
+      {
+       "serviceLabel": "Daños en la pantalla exterior y el vidrio trasero",
+       "price": "€629",
+       "sortOrder": "9"
+      },
+      {
+       "serviceLabel": "Daños en la pantalla interior",
+       "price": "€1.149",
+       "sortOrder": "7"
+      },
+      {
+       "serviceLabel": "Otros daños",
+       "price": "€1.719",
+       "sortOrder": "4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "product_tag_id": "TAG_1789103410026",
+   "product_eng_title": "iPhone 18 Pro",
+   "product_loc_title": "iPhone 18 Pro",
+   "children_present": true,
+   "sort_order": "25",
+   "isDefault": false,
+   "imageUrl": "https://cdsassets.apple.com/content/services/pub/image?productid=PRICE115&size=240x240",
+   "showEstimateDisclaimer": false,
+   "childrenProducts": [
+    {
+     "product_tag_id": "TAG_1789103412101",
+     "product_eng_title": "iPhone 18 Pro Max",
+     "product_loc_title": "iPhone 18 Pro Max",
+     "children_present": false,
+     "sort_order": "10",
+     "isDefault": true,
+     "imageUrl": "https://cdsassets.apple.com/content/services/pub/image?productid=301317&size=240x240",
+     "showEstimateDisclaimer": false,
+     "services": [
+      {
+       "serviceLabel": "Reparación de la batería",
+       "price": "€149",
+       "sortOrder": "50"
+      },
+      {
+       "serviceLabel": "Daños en el vidrio trasero",
+       "price": "€169",
+       "sortOrder": "14"
+      },
+      {
+       "serviceLabel": "Daños en la cámara trasera",
+       "price": "€299",
+       "sortOrder": "12"
+      },
+      {
+       "serviceLabel": "Daños en la pantalla",
+       "price": "€489",
+       "sortOrder": "10"
+      },
+      {
+       "serviceLabel": "Daños en la pantalla y el vidrio trasero",
+       "price": "€585",
+       "sortOrder": "8"
+      },
+      {
+       "serviceLabel": "Otros daños",
+       "price": "€1.059",
+       "sortOrder": "4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "product_tag_id": "TAG_1754518889973",
+   "product_eng_title": "iPhone SE",
+   "product_loc_title": "iPhone SE",
+   "children_present": true,
+   "sort_order": "2",
+   "isDefault": false,
+   "imageUrl": "https://cdsassets.apple.com/content/services/pub/image?productid=PRICE103&size=240x240",
+   "showEstimateDisclaimer": false,
+   "childrenProducts": [
+    {
+     "product_tag_id": "TAG_1754519567299",
+     "product_eng_title": "iPhone SE (3rd generation)",
+     "product_loc_title": "iPhone SE (3.ª generación)",
+     "children_present": false,
+     "sort_order": "3",
+     "isDefault": true,
+     "imageUrl": "https://cdsassets.apple.com/content/services/pub/image?productid=300865&size=240x240",
+     "showEstimateDisclaimer": false,
+     "services": [
+      {
+       "serviceLabel": "Reparación de la batería",
+       "price": "€79",
+       "sortOrder": "50"
+      },
+      {
+       "serviceLabel": "Daños en la pantalla",
+       "price": "€185",
+       "sortOrder": "10"
+      },
+      {
+       "serviceLabel": "Otros daños",
+       "price": "€409",
+       "sortOrder": "4"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

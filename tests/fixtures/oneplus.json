@@ -1,0 +1,68 @@
+{
+ "models": {
+  "data": [
+   {
+    "pathKey": "42",
+    "pathValue": "OnePlus 10 Pro"
+   },
+   {
+    "pathKey": "58",
+    "pathValue": "OP Open"
+   },
+   {
+    "pathKey": "39",
+    "pathValue": "OnePlus Buds Pro"
+   }
+  ]
+ },
+ "prices": {
+  "42": {
+   "data": [
+    {
+     "country": "DE,ES,FR",
+     "costs": 22200,
+     "enName": "Screen",
+     "currency": "EUR"
+    },
+    {
+     "country": "DE,ES",
+     "costs": 1800,
+     "enName": "Battery",
+     "currency": "EUR"
+    },
+    {
+     "country": "DE,ES",
+     "costs": 7500,
+     "enName": "Rear main camera",
+     "currency": "EUR"
+    },
+    {
+     "country": "GB",
+     "costs": 19900,
+     "enName": "Screen",
+     "currency": "GBP"
+    }
+   ]
+  },
+  "58": {
+   "data": [
+    {
+     "country": "ES",
+     "costs": 49900,
+     "enName": "Screen",
+     "currency": "EUR"
+    }
+   ]
+  },
+  "39": {
+   "data": [
+    {
+     "country": "ES",
+     "costs": 5000,
+     "enName": "Battery",
+     "currency": "EUR"
+    }
+   ]
+  }
+ }
+}
