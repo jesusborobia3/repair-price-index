@@ -4,7 +4,7 @@ Official screen and battery repair prices for phones sold in the EU, collected f
 
 The goal is a single table that shows how much an official repair costs as a share of the phone's launch price. The EU Right to Repair Directive (2024/1799) asks for a "reasonable" price but sets no figure, and France's ADEME found people stop repairing once the cost goes above 20-30 % of the price of the device.
 
-**Status:** pieces 1-4 of 5 (repair prices, launch prices, brand coverage, a static website in `site/` and a monthly update).
+**Status:** ready to launch (repair prices, launch prices, brand coverage, a static website in `site/` and a monthly update). See `LAUNCH.md` and `ISSUES.md`.
 
 ## Sources (captured 2026-11-29)
 
@@ -27,7 +27,7 @@ The goal is a single table that shows how much an official repair costs as a sha
 | Fairphone | `html` | The prices are in the page |
 | Google | `interactive` | [The estimator](https://store.google.com/es/repair-cost-estimator) lists 25 Pixels, but a price only shows up after you pick a model. The call behind it hasn't been found yet |
 | Xiaomi | `captcha` | [The price page](https://www.mi.com/es/support/spare-parts-price/) exists, but its API answers every request with a reCAPTCHA challenge. Only a person in a browser can read the prices. This project won't try to get around that |
-| Motorola | `none` | No official repair price page on motorola.com/es. Official parts are sold through iFixit |
+| Motorola | `none` | No official repair price page on motorola.com/es or [its support site](https://es-es.support.motorola.com/). Official parts are sold through iFixit |
 
 ## Adding prices by hand
 

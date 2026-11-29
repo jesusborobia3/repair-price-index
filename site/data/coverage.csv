@@ -5,4 +5,4 @@ OnePlus,ES,api,part,https://www.oneplus.com/es/support/repair-pricing/details,AP
 Fairphone,EU,html,part,https://shop.fairphone.com/spare-parts,Price table in the page HTML,2026-11-29
 Google,ES,interactive,repair,https://store.google.com/es/repair-cost-estimator,Model list is in the HTML (25 Pixels) but prices only appear after picking a model in the estimator; the call behind it was not found yet,2026-11-29
 Xiaomi,ES,captcha,repair,https://www.mi.com/es/support/spare-parts-price/,The price API (ams-go.buy.mi.com/es/isp/api/XGetPrice) answers every request with a reCAPTCHA challenge; prices can only be read by a person in a browser,2026-11-29
-Motorola,ES,none,,https://www.motorola.com/es/es/,No official repair price page found on motorola.com/es; official parts are sold through iFixit,2026-11-29
+Motorola,ES,none,,https://es-es.support.motorola.com/,No official repair price page found on motorola.com/es or its support site; official parts are sold through iFixit,2026-11-29

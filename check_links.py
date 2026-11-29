@@ -20,7 +20,7 @@ from repair_index.links import LINK_KEYS, collect_urls, merge_status
 
 DATA = pathlib.Path(__file__).parent / "data"
 SOURCES = ["prices.csv", "manual.csv", "launch_prices.csv", "coverage.csv"]
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+UA = "repair-price-index-linkcheck/1.0 (+https://github.com/jesusborobia3/repair-price-index)"
 
 
 def read(path):
@@ -30,6 +30,11 @@ def read(path):
         return list(csv.DictReader(f))
 
 
+# Some sites refuse HEAD with one of these but answer GET normally
+# (es-es.support.motorola.com sends 401 to HEAD, 200 to GET).
+HEAD_RETRY = (401, 403, 405, 501)
+
+
 def status_of(url: str) -> int:
     for method in ("HEAD", "GET"):
         req = urllib.request.Request(url, method=method, headers={"User-Agent": UA})
@@ -37,7 +42,7 @@ def status_of(url: str) -> int:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.status
         except urllib.error.HTTPError as e:
-            if method == "HEAD" and e.code in (403, 405, 501):
+            if method == "HEAD" and e.code in HEAD_RETRY:
                 continue
             return e.code
         except Exception:
