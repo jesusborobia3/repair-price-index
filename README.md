@@ -4,7 +4,7 @@ Official screen and battery repair prices for phones sold in the EU, collected f
 
 The goal is a single table that shows how much an official repair costs as a share of the phone's launch price. The EU Right to Repair Directive (2024/1799) asks for a "reasonable" price but sets no figure, and France's ADEME found people stop repairing once the cost goes above 20-30 % of the price of the device.
 
-**Status:** pieces 1 and 2a of 5 (repair prices and launch prices). There is no website yet.
+**Status:** pieces 1 and 2 of 5 (repair prices, launch prices and brand coverage). There is no website yet.
 
 ## Sources (captured 2026-11-29)
 
@@ -17,7 +17,21 @@ The goal is a single table that shows how much an official repair costs as a sha
 
 `price_kind` matters. A `repair` price includes labour, while a `part` price is only the component. Only compare like with like.
 
-Google, Xiaomi and Motorola don't publish a machine-readable price list yet. They're on the list for piece 2, where prices get captured by hand with their URL and date.
+## Which brands publish their prices
+
+`data/coverage.csv` records, for each brand, whether an official repair price is public and how you can get it. That's a finding in itself:
+
+| Brand | Access | What happens |
+|---|---|---|
+| Apple, Samsung, OnePlus | `api` | A JSON file or API sits behind the price page, so a script can read it |
+| Fairphone | `html` | The prices are in the page |
+| Google | `interactive` | [The estimator](https://store.google.com/es/repair-cost-estimator) lists 25 Pixels, but a price only shows up after you pick a model. The call behind it hasn't been found yet |
+| Xiaomi | `captcha` | [The price page](https://www.mi.com/es/support/spare-parts-price/) exists, but its API answers every request with a reCAPTCHA challenge. Only a person in a browser can read the prices. This project won't try to get around that |
+| Motorola | `none` | No official repair price page on motorola.com/es. Official parts are sold through iFixit |
+
+## Adding prices by hand
+
+For the brands a script can't read, add rows to `data/manual.csv`. It uses the same columns as `prices.csv`. Each row needs an `https://` link to the maker's own page and the date you saw the price. `build_index.py` checks every row and stops if something is wrong. When a price was also fetched automatically, the fetched one wins.
 
 ## Repair cost as a share of the launch price
 
