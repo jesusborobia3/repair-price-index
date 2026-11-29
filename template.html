@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repair Price Index: official phone repair prices in the EU</title>
+<meta name="description" content="Official screen and battery repair prices for phones sold in the EU, as a share of the launch price, with the source of every number.">
+<style>
+:root{--low:#d8f0d8;--borderline:#fff1c2;--high:#f8d0cc;--ink:#1d1d1f;--mute:#666}
+body{font:16px/1.5 system-ui,sans-serif;color:var(--ink);max-width:1000px;margin:0 auto;padding:1rem}
+h1{font-size:1.6rem;margin-bottom:.2rem}
+.lead{color:var(--mute);margin-top:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.6rem;margin:1rem 0}
+.facts div{border:1px solid #ddd;border-radius:6px;padding:.6rem}
+.facts b{display:block;font-size:1.4rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid #e3e3e3;padding:.35rem .4rem;text-align:left;vertical-align:top}
+th{cursor:pointer;background:#f6f6f6;position:sticky;top:0}
+td.n{text-align:right;white-space:nowrap}
+td small{color:var(--mute);display:block}
+.low{background:var(--low)}.borderline{background:var(--borderline)}.high{background:var(--high)}
+.acc.api,.acc.html{background:var(--low)}.acc.interactive{background:var(--borderline)}.acc.captcha,.acc.none{background:var(--high)}
+.legend span{padding:.1rem .4rem;border-radius:4px;margin-right:.4rem}
+#q{padding:.4rem;width:100%;max-width:320px;margin:.5rem 0}
+footer{color:var(--mute);font-size:.85rem;margin-top:2rem}
+</style>
+</head>
+<body>
+<h1>Repair Price Index</h1>
+<p class="lead">What an official screen or battery repair costs for phones sold in the EU, as a share of the phone's launch price. Every number links to the maker's own page. Data from {{DATE}}.</p>
+
+<div class="facts">
+<div><b>{{N_SCREENS_HIGH}} of {{N_SCREENS}}</b>main screens cost more than 30 % of the phone</div>
+<div><b>{{BATT_MIN}}-{{BATT_MAX}} %</b>is what a battery costs, everywhere</div>
+<div><b>{{WORST}}</b>is the most expensive screen relative to the phone</div>
+<div><b>{{N_PRICES}}</b>official prices collected, {{N_PAIRS}} with a launch price</div>
+</div>
+
+<p>France's ADEME found that people give up on a repair once it costs more than 20-30 % of the device. The EU Right to Repair Directive (2024/1799) asks for a "reasonable" price but sets no number. This table uses that 20-30 % band.</p>
+<p class="legend"><span class="low">under 20 %</span><span class="borderline">20-30 %</span><span class="high">over 30 %</span></p>
+
+<h2>Repair cost as a share of the launch price</h2>
+<p><small><b>repair</b> includes labour (Apple, Samsung). <b>part</b> is the spare part only (OnePlus, Fairphone). Samsung repair prices are from Ireland because the Spanish checker returns 404; launch prices are Spanish. Launch price is the cheapest configuration. Click a column to sort.</small></p>
+<input id="q" type="search" placeholder="Filter: brand or model" aria-label="Filter">
+<table id="idx">
+<thead><tr><th>Brand</th><th>Model</th><th>Part</th><th>Official repair</th><th>Launch price</th><th>Share</th></tr></thead>
+<tbody>
+{{INDEX_ROWS}}
+</tbody>
+</table>
+
+<h2>Which brands publish their prices</h2>
+<table>
+<thead><tr><th>Brand</th><th>Country</th><th>Access</th><th>What happens</th></tr></thead>
+<tbody>
+{{COVERAGE_ROWS}}
+</tbody>
+</table>
+
+<h2>Download</h2>
+<ul>
+<li><a href="data/index.csv">index.csv</a>: repair price, launch price and share, one row per model and part</li>
+<li><a href="data/prices.csv">prices.csv</a>: every official repair price collected, including models without a launch price</li>
+<li><a href="data/launch_prices.csv">launch_prices.csv</a>: launch prices with their press release</li>
+<li><a href="data/coverage.csv">coverage.csv</a>: how each brand publishes (or doesn't)</li>
+</ul>
+<p>Open data, CC BY 4.0. Code MIT. Missing a brand or a country? Prices can be added by hand in <code>data/manual.csv</code>, with a link to the maker's page.</p>
+
+<footer>Not affiliated with any manufacturer. Prices change; check the linked page before you decide.</footer>
+
+<script>
+(function(){
+var t=document.getElementById('idx'),b=t.tBodies[0],q=document.getElementById('q');
+q.addEventListener('input',function(){var s=q.value.toLowerCase();
+for(var r of b.rows){r.hidden=s&&r.cells[0].textContent.concat(' ',r.cells[1].textContent).toLowerCase().indexOf(s)<0;}});
+t.tHead.rows[0].querySelectorAll('th').forEach(function(th,i){var asc=false;th.addEventListener('click',function(){
+asc=!asc;var rows=Array.from(b.rows);rows.sort(function(x,y){
+var a=x.cells[i],c=y.cells[i],va=a.dataset.v,vc=c.dataset.v;
+var r=(va!==undefined&&vc!==undefined)?parseFloat(va)-parseFloat(vc):a.textContent.localeCompare(c.textContent);
+return asc?r:-r;});rows.forEach(function(r){b.appendChild(r);});});});
+})();
+</script>
+</body>
+</html>

@@ -4,7 +4,7 @@ Official screen and battery repair prices for phones sold in the EU, collected f
 
 The goal is a single table that shows how much an official repair costs as a share of the phone's launch price. The EU Right to Repair Directive (2024/1799) asks for a "reasonable" price but sets no figure, and France's ADEME found people stop repairing once the cost goes above 20-30 % of the price of the device.
 
-**Status:** pieces 1 and 2 of 5 (repair prices, launch prices and brand coverage). There is no website yet.
+**Status:** pieces 1-3 of 5 (repair prices, launch prices, brand coverage and a static website in `site/`).
 
 ## Sources (captured 2026-11-29)
 
@@ -51,6 +51,7 @@ Caveat: Samsung's repair prices are Irish (the Spanish checker returns 404) and 
 python3 fetch.py                # all sources -> data/prices.csv and data/prices.json
 python3 fetch.py --only apple   # just one
 python3 build_index.py          # data/index.csv (no network)
+python3 build_site.py           # site/index.html + site/data/*.csv (no network)
 python3 -m pytest -q            # parsers are tested against saved fixtures
 ```
 
