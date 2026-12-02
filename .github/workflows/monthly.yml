@@ -57,7 +57,8 @@ jobs:
           for r in csv.DictReader(open("data/links.csv")):
               if r["broken"] == "yes":
                   lines.append(f"- Link broken ({r['status']}): {r['url']} (in {r['used_in']})")
-          print("\n".join(lines))
+          if lines:  # print("") would leave a newline and open an empty issue
+              print("\n".join(lines))
           EOF
           if [ -s problems.md ]; then
             title="Monthly run: sources or links need a look"
